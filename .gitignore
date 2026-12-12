@@ -1,0 +1,22 @@
+# Dependensi
+node_modules/
+
+# Hasil build (dibuat ulang dengan `npm run build`)
+dist/
+
+# Cadangan tema lama (hanya disimpan lokal)
+_backup_tema_lama/
+
+# Log & file sistem
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Variabel lingkungan
+.env
+.env.*
