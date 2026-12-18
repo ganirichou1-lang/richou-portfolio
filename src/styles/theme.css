@@ -714,9 +714,12 @@ ul {
   background: #121212;
 }
 
-.cp-preview svg {
+.cp-preview svg,
+.cp-preview img {
   width: 100%;
   height: 100%;
+  object-fit: cover;
+  object-position: top;
 }
 
 .cp-title {
@@ -1482,13 +1485,17 @@ ul {
   background: #141414;
 }
 
-.pcard-frame svg {
+.pcard-frame svg,
+.pcard-frame img {
   width: 100%;
   height: 100%;
+  object-fit: cover;
+  object-position: top;
   transition: transform 0.5s var(--ease);
 }
 
-.project-card:hover .pcard-frame svg {
+.project-card:hover .pcard-frame svg,
+.project-card:hover .pcard-frame img {
   transform: scale(1.05);
 }
 
@@ -1602,9 +1609,12 @@ ul {
   background: #111111;
 }
 
-.modal-preview svg {
+.modal-preview svg,
+.modal-preview img {
   width: 100%;
   height: 100%;
+  object-fit: cover;
+  object-position: top;
 }
 
 .modal-meta {

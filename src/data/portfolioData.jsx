@@ -77,7 +77,7 @@ export const SKILLS = [
   },
   {
     name: 'Python',
-    filter: 'python',
+    filter: 'all',
     bg: 'linear-gradient(145deg, #1E3A5F 0%, #10233C 100%)',
     icon: (
       <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
@@ -177,306 +177,126 @@ export const EXPERIENCES = [
   },
 ];
 
+/*
+ * Semua project di bawah ini sudah live di Vercel.
+ * demoUrl = domain production di Vercel, repoUrl = repository di GitHub.
+ * Gambar preview (1280x832) disimpan di public/assets/projects/.
+ */
+const screenshot = (file, alt) => (
+  <img
+    src={`./assets/projects/${file}`}
+    alt={alt}
+    width="1280"
+    height="832"
+    decoding="async"
+    draggable="false"
+  />
+);
+
 export const PROJECTS = [
   {
-    id: 'wikrama-elibrary',
-    title: 'Wikrama E-Library',
+    id: 'laporbk',
+    title: 'LaporBK',
     category: 'laravel',
     categoryLabel: 'LARAVEL FULLSTACK',
     year: '2026',
     tilt: -2.6,
-    tapeTilt: 3,
     summary:
-      'Sistem perpustakaan digital sekolah untuk katalog buku, peminjaman otomatis, dan laporan admin.',
+      'Layanan Bimbingan & Konseling SMK Wikrama Bogor: ajukan konsultasi, chat privat, dan lapor secara rahasia.',
     description:
-      'Aplikasi web fullstack berbasis Laravel untuk memodernisasi manajemen perpustakaan sekolah di SMK Wikrama Bogor. Siswa dapat mencari buku secara instan dan memantau status peminjaman, sementara petugas mendapat dashboard statistik serta export laporan PDF.',
+      'Aplikasi "Ruang BK" untuk menghubungkan siswa, Guru BK, dan pembimbing rayon. Siswa memilih jadwal konsultasi dari slot yang kosong, mengobrol lewat chat privat, dan memantau tindak lanjut laporannya, sementara Guru BK mengelola kasus dan hasil konsultasi dari satu dashboard.',
     features: [
-      'Autentikasi multi-role (Admin, Petugas, dan Siswa) dengan Laravel Breeze',
-      'Pencarian & filter kategori buku real-time plus penghitung denda otomatis',
-      'Dashboard ringkasan peminjaman bulanan & export laporan ke Excel/PDF',
+      'Tiga peran (Siswa, Guru BK, Pembimbing Rayon) dengan hak akses masing-masing',
+      'Pengajuan konsultasi lewat kalender & slot jam kosong, online maupun tatap muka',
+      'Laporan pribadi, linimasa tindak lanjut, serta ekspor PDF & Excel',
     ],
-    stack: ['Laravel', 'PHP', 'MySQL', 'Tailwind CSS'],
-    demoUrl: 'https://github.com/ganirichou1-lang',
-    repoUrl: 'https://github.com/ganirichou1-lang',
-    preview: (
-      <svg viewBox="0 0 400 260" fill="none">
-        <rect width="400" height="260" fill="#11131A" />
-        <rect x="0" y="0" width="84" height="260" fill="#181B25" />
-        <circle cx="20" cy="20" r="4" fill="#FF5F56" />
-        <circle cx="34" cy="20" r="4" fill="#FFBD2E" />
-        <circle cx="48" cy="20" r="4" fill="#27C93F" />
-        <rect x="14" y="44" width="56" height="10" rx="3" fill="#EE1622" />
-        <rect x="14" y="66" width="48" height="7" rx="3" fill="#374151" />
-        <rect x="14" y="82" width="52" height="7" rx="3" fill="#374151" />
-        <rect x="14" y="98" width="42" height="7" rx="3" fill="#374151" />
-        <rect x="14" y="114" width="50" height="7" rx="3" fill="#374151" />
-        <text x="102" y="34" fill="#FFFFFF" fontFamily="sans-serif" fontWeight="800" fontSize="13">WIKRAMA E-LIBRARY</text>
-        <rect x="292" y="20" width="90" height="22" rx="6" fill="#1F2433" stroke="#374151" />
-        <text x="304" y="34" fill="#9CA3AF" fontFamily="sans-serif" fontSize="9">Cari buku...</text>
-        <rect x="102" y="54" width="86" height="50" rx="8" fill="#1C202E" stroke="#2D3348" />
-        <text x="112" y="72" fill="#9CA3AF" fontFamily="sans-serif" fontSize="8">TOTAL BUKU</text>
-        <text x="112" y="93" fill="#FFFFFF" fontFamily="sans-serif" fontWeight="800" fontSize="18">1,248</text>
-        <rect x="198" y="54" width="86" height="50" rx="8" fill="#1C202E" stroke="#2D3348" />
-        <text x="208" y="72" fill="#9CA3AF" fontFamily="sans-serif" fontSize="8">DIPINJAM</text>
-        <text x="208" y="93" fill="#F97316" fontFamily="sans-serif" fontWeight="800" fontSize="18">84</text>
-        <rect x="294" y="54" width="88" height="50" rx="8" fill="#EE1622" />
-        <text x="304" y="72" fill="#FFE4E6" fontFamily="sans-serif" fontSize="8">ANGGOTA</text>
-        <text x="304" y="93" fill="#FFFFFF" fontFamily="sans-serif" fontWeight="800" fontSize="18">640</text>
-        <rect x="102" y="118" width="280" height="124" rx="10" fill="#181C28" stroke="#2A3042" />
-        <text x="116" y="138" fill="#E5E7EB" fontFamily="sans-serif" fontWeight="700" fontSize="10">Katalog Buku Terbaru</text>
-        <rect x="116" y="150" width="76" height="78" rx="6" fill="#2563EB" />
-        <rect x="124" y="162" width="44" height="6" rx="2" fill="#BFDBFE" />
-        <rect x="124" y="173" width="56" height="4" rx="2" fill="#93C5FD" />
-        <rect x="124" y="210" width="38" height="9" rx="4" fill="#1E3A8A" />
-        <rect x="204" y="150" width="76" height="78" rx="6" fill="#059669" />
-        <rect x="212" y="162" width="48" height="6" rx="2" fill="#A7F3D0" />
-        <rect x="212" y="173" width="54" height="4" rx="2" fill="#6EE7B7" />
-        <rect x="212" y="210" width="38" height="9" rx="4" fill="#064E3B" />
-        <rect x="292" y="150" width="76" height="78" rx="6" fill="#7C3AED" />
-        <rect x="300" y="162" width="42" height="6" rx="2" fill="#DDD6FE" />
-        <rect x="300" y="173" width="52" height="4" rx="2" fill="#C4B5FD" />
-        <rect x="300" y="210" width="38" height="9" rx="4" fill="#4C1D95" />
-      </svg>
-    ),
+    stack: ['Laravel', 'PHP', 'Tailwind CSS', 'JavaScript'],
+    demoUrl: 'https://laporbk.vercel.app',
+    repoUrl: 'https://github.com/ganirichou1-lang/LAPORBK',
+    preview: screenshot('laporbk.webp', 'Tampilan halaman depan LaporBK'),
   },
   {
-    id: 'absensi-qr-wikrama',
-    title: 'Absensi Siswa QR',
-    category: 'laravel',
-    categoryLabel: 'LARAVEL + JS',
+    id: 'web-smkwikrama',
+    title: 'Web SMK Wikrama',
+    category: 'frontend',
+    categoryLabel: 'NEXT.JS + THREE.JS',
     year: '2026',
     tilt: 2.1,
-    tapeTilt: -3,
     summary:
-      'Portal absensi kelas berbasis scan QR Code dengan rekap kehadiran harian real-time.',
+      'Website 3D interaktif tentang sejarah dan tujuh jurusan SMK Wikrama Bogor.',
     description:
-      'Sistem absensi digital cepat yang memanfaatkan pemindai QR langsung dari browser menggunakan JavaScript dan backend Laravel. Mengurangi antrean absensi manual dan langsung merekap persentase kehadiran per rayon/rombel.',
+      'Website bercerita yang menampilkan kampus SMK Wikrama Bogor sebagai model 3D. Saat halaman digulir, pengunjung diajak menyusuri perjalanan sekolah sejak 1996 sampai mengenal tujuh jurusan yang ada sekarang.',
     features: [
-      'Generate kartu QR unik per siswa otomatis dari NIS',
-      'Scanner kamera real-time langsung di web browser tanpa install aplikasi',
-      'Rekap hadir, izin, sakit, dan keterlambatan per minggu & semester',
+      'Model 3D kampus di browser dengan Three.js & React Three Fiber',
+      'Animasi mengikuti scroll dengan GSAP dan smooth scroll Lenis',
+      'Linimasa sejarah sekolah dan pengenalan tujuh jurusan',
     ],
-    stack: ['Laravel', 'JavaScript', 'MySQL', 'CSS3'],
-    demoUrl: 'https://github.com/ganirichou1-lang',
-    repoUrl: 'https://github.com/ganirichou1-lang',
-    preview: (
-      <svg viewBox="0 0 400 260" fill="none">
-        <rect width="400" height="260" fill="#F4F2EC" />
-        <rect x="22" y="22" width="160" height="216" rx="14" fill="#141414" />
-        <text x="42" y="48" fill="#FFFFFF" fontFamily="sans-serif" fontWeight="800" fontSize="11">SCAN QR ABSENSI</text>
-        <rect x="42" y="64" width="120" height="120" rx="10" fill="#1F1F23" stroke="#EE1622" strokeWidth="2" strokeDasharray="6 4" />
-        <rect x="58" y="80" width="24" height="24" rx="3" stroke="#FFFFFF" strokeWidth="3" />
-        <rect x="65" y="87" width="10" height="10" fill="#FFFFFF" />
-        <rect x="122" y="80" width="24" height="24" rx="3" stroke="#FFFFFF" strokeWidth="3" />
-        <rect x="129" y="87" width="10" height="10" fill="#FFFFFF" />
-        <rect x="58" y="144" width="24" height="24" rx="3" stroke="#FFFFFF" strokeWidth="3" />
-        <rect x="65" y="151" width="10" height="10" fill="#FFFFFF" />
-        <rect x="92" y="92" width="16" height="16" fill="#EE1622" />
-        <rect x="94" y="118" width="24" height="12" fill="#FFFFFF" />
-        <rect x="126" y="142" width="18" height="24" fill="#FFFFFF" />
-        <line x1="46" y1="124" x2="158" y2="124" stroke="#EE1622" strokeWidth="2.5" />
-        <rect x="42" y="198" width="120" height="24" rx="6" fill="#16A34A" />
-        <text x="64" y="214" fill="#FFFFFF" fontFamily="sans-serif" fontWeight="700" fontSize="10">HADIR • 06:48</text>
-        <rect x="200" y="22" width="178" height="216" rx="14" fill="#FFFFFF" stroke="#E5E5E0" strokeWidth="1.5" />
-        <text x="216" y="48" fill="#141414" fontFamily="sans-serif" fontWeight="800" fontSize="11">REKAP ROMBEL PPLG</text>
-        <rect x="216" y="64" width="146" height="36" rx="8" fill="#F9FAFB" stroke="#E5E7EB" />
-        <circle cx="234" cy="82" r="10" fill="#141414" />
-        <rect x="250" y="75" width="68" height="6" rx="2" fill="#1F2937" />
-        <rect x="250" y="86" width="42" height="5" rx="2" fill="#9CA3AF" />
-        <rect x="326" y="75" width="28" height="14" rx="7" fill="#DCFCE7" />
-        <rect x="216" y="108" width="146" height="36" rx="8" fill="#F9FAFB" stroke="#E5E7EB" />
-        <circle cx="234" cy="126" r="10" fill="#2563EB" />
-        <rect x="250" y="119" width="60" height="6" rx="2" fill="#1F2937" />
-        <rect x="250" y="130" width="46" height="5" rx="2" fill="#9CA3AF" />
-        <rect x="326" y="119" width="28" height="14" rx="7" fill="#DCFCE7" />
-        <rect x="216" y="152" width="146" height="36" rx="8" fill="#F9FAFB" stroke="#E5E7EB" />
-        <circle cx="234" cy="170" r="10" fill="#EA580C" />
-        <rect x="250" y="163" width="72" height="6" rx="2" fill="#1F2937" />
-        <rect x="250" y="174" width="38" height="5" rx="2" fill="#9CA3AF" />
-        <rect x="326" y="163" width="28" height="14" rx="7" fill="#FEF3C7" />
-        <rect x="216" y="200" width="146" height="22" rx="6" fill="#141414" />
-        <text x="242" y="215" fill="#FFFFFF" fontFamily="sans-serif" fontWeight="700" fontSize="9">KEHADIRAN: 98.4%</text>
-      </svg>
-    ),
+    stack: ['Next.js', 'TypeScript', 'Three.js', 'GSAP'],
+    demoUrl: 'https://web-smkwikrama.vercel.app',
+    repoUrl: 'https://github.com/ganirichou1-lang/WEB-SMKWIKRAMA',
+    preview: screenshot('web-smkwikrama.webp', 'Tampilan model 3D kampus di Web SMK Wikrama'),
   },
   {
-    id: 'pytask-automation',
-    title: 'PyTask Bot & CLI',
-    category: 'python',
-    categoryLabel: 'PYTHON + AUTOMATION',
-    year: '2025',
-    tilt: -1.8,
-    tapeTilt: 2,
-    summary:
-      'Tools Python untuk manajemen deadline tugas sekolah, otomasi file, dan pengingat jadwal.',
-    description:
-      'Aplikasi produktivitas berbasis Python yang menggabungkan antarmuka CLI cepat dengan mini web dashboard. Membantu pelajar mengelompokkan deadline mata pelajaran, merapikan folder tugas otomatis, dan mengirim pengingat jadwal.',
-    features: [
-      'CLI interaktif dengan pewarnaan status prioritas (High / Medium / Done)',
-      'Auto-organizer folder project & tugas berdasarkan ekstensi file',
-      'Penyimpanan lokal ringan dengan SQLite + export jadwal ke JSON/CSV',
-    ],
-    stack: ['Python', 'SQLite', 'HTML5', 'CSS3'],
-    demoUrl: 'https://github.com/ganirichou1-lang',
-    repoUrl: 'https://github.com/ganirichou1-lang',
-    preview: (
-      <svg viewBox="0 0 400 260" fill="none">
-        <rect width="400" height="260" fill="#0D1117" />
-        <rect x="18" y="18" width="364" height="224" rx="12" fill="#161B22" stroke="#30363D" strokeWidth="1.5" />
-        <rect x="18" y="18" width="364" height="32" rx="12" fill="#21262D" />
-        <circle cx="38" cy="34" r="5" fill="#FF5F56" />
-        <circle cx="54" cy="34" r="5" fill="#FFBD2E" />
-        <circle cx="70" cy="34" r="5" fill="#27C93F" />
-        <text x="150" y="38" fill="#8B949E" fontFamily="monospace" fontSize="10">richou@wikrama:~/pytask</text>
-        <text x="34" y="76" fill="#58A6FF" fontFamily="monospace" fontWeight="700" fontSize="11">$ python pytask.py --status</text>
-        <text x="34" y="100" fill="#FFD43B" fontFamily="monospace" fontSize="10">[✓] 01. Build Laravel REST API      (DONE)</text>
-        <text x="34" y="120" fill="#3FB950" fontFamily="monospace" fontSize="10">[✓] 02. Push Portfolio ke GitHub    (DONE)</text>
-        <text x="34" y="140" fill="#F85149" fontFamily="monospace" fontSize="10">[!] 03. Uji Kompetensi PPLG         (HIGH)</text>
-        <text x="34" y="160" fill="#C9D1D9" fontFamily="monospace" fontSize="10">[•] 04. Auto-backup database.sql    (SCHED)</text>
-        <rect x="34" y="180" width="332" height="44" rx="8" fill="#0D1117" stroke="#30363D" />
-        <text x="48" y="198" fill="#8B949E" fontFamily="monospace" fontSize="9">PROGRESS MINGGU INI</text>
-        <rect x="48" y="206" width="248" height="8" rx="4" fill="#21262D" />
-        <rect x="48" y="206" width="198" height="8" rx="4" fill="#FFD43B" />
-        <text x="310" y="213" fill="#FFD43B" fontFamily="monospace" fontWeight="700" fontSize="10">80%</text>
-      </svg>
-    ),
-  },
-  {
-    id: 'cashflow-pos',
-    title: 'CashFlow Kasir POS',
-    category: 'laravel',
-    categoryLabel: 'LARAVEL + MYSQL',
-    year: '2025',
-    tilt: 2.3,
-    tapeTilt: -2,
-    summary:
-      'Aplikasi kasir web (Point of Sale) untuk UMKM dengan hitung keranjang otomatis & cetak struk.',
-    description:
-      'Sistem Point of Sale modern berbasis web yang dirancang agar mudah dipakai kasir di layar desktop maupun tablet. Mendukung manajemen stok barang, perhitungan kembalian real-time, dan grafik omzet harian.',
-    features: [
-      'Keranjang transaksi cepat dengan kalkulasi subtotal, diskon, dan kembalian instan',
-      'Manajemen stok otomatis berkurang setiap transaksi sukses',
-      'Cetak struk transaksi bersih & grafik penjualan mingguan',
-    ],
-    stack: ['Laravel', 'JavaScript', 'MySQL', 'Bootstrap'],
-    demoUrl: 'https://github.com/ganirichou1-lang',
-    repoUrl: 'https://github.com/ganirichou1-lang',
-    preview: (
-      <svg viewBox="0 0 400 260" fill="none">
-        <rect width="400" height="260" fill="#18181B" />
-        <text x="22" y="34" fill="#FAFAFA" fontFamily="sans-serif" fontWeight="800" fontSize="12">CASHFLOW POS</text>
-        <rect x="22" y="48" width="102" height="86" rx="10" fill="#27272A" />
-        <rect x="32" y="58" width="82" height="40" rx="6" fill="#F97316" />
-        <rect x="32" y="106" width="54" height="6" rx="2" fill="#E4E4E7" />
-        <text x="32" y="126" fill="#FACC15" fontFamily="sans-serif" fontWeight="700" fontSize="9">Rp 18.000</text>
-        <rect x="134" y="48" width="102" height="86" rx="10" fill="#27272A" />
-        <rect x="144" y="58" width="82" height="40" rx="6" fill="#06B6D4" />
-        <rect x="144" y="106" width="60" height="6" rx="2" fill="#E4E4E7" />
-        <text x="144" y="126" fill="#FACC15" fontFamily="sans-serif" fontWeight="700" fontSize="9">Rp 24.000</text>
-        <rect x="22" y="146" width="102" height="86" rx="10" fill="#27272A" />
-        <rect x="32" y="156" width="82" height="40" rx="6" fill="#10B981" />
-        <rect x="32" y="204" width="58" height="6" rx="2" fill="#E4E4E7" />
-        <text x="32" y="224" fill="#FACC15" fontFamily="sans-serif" fontWeight="700" fontSize="9">Rp 15.000</text>
-        <rect x="134" y="146" width="102" height="86" rx="10" fill="#27272A" />
-        <rect x="144" y="156" width="82" height="40" rx="6" fill="#8B5CF6" />
-        <rect x="144" y="204" width="50" height="6" rx="2" fill="#E4E4E7" />
-        <text x="144" y="224" fill="#FACC15" fontFamily="sans-serif" fontWeight="700" fontSize="9">Rp 32.000</text>
-        <rect x="252" y="22" width="128" height="216" rx="10" fill="#FAF9F5" />
-        <text x="268" y="46" fill="#18181B" fontFamily="monospace" fontWeight="800" fontSize="11">STRUK #0482</text>
-        <line x1="266" y1="56" x2="366" y2="56" stroke="#D4D4D8" strokeDasharray="3 3" />
-        <text x="268" y="76" fill="#3F3F46" fontFamily="monospace" fontSize="9">2x Matcha   36k</text>
-        <text x="268" y="96" fill="#3F3F46" fontFamily="monospace" fontSize="9">1x Latte    24k</text>
-        <text x="268" y="116" fill="#3F3F46" fontFamily="monospace" fontSize="9">1x Croiss   18k</text>
-        <line x1="266" y1="148" x2="366" y2="148" stroke="#D4D4D8" strokeDasharray="3 3" />
-        <text x="268" y="170" fill="#18181B" fontFamily="sans-serif" fontWeight="800" fontSize="13">Rp 78.000</text>
-        <rect x="266" y="190" width="100" height="32" rx="7" fill="#EE1622" />
-        <text x="290" y="210" fill="#FFFFFF" fontFamily="sans-serif" fontWeight="800" fontSize="10">BAYAR ↗</text>
-      </svg>
-    ),
-  },
-  {
-    id: 'kopinusa-web',
-    title: 'KopiNusa Store',
+    id: 'kegiatanku',
+    title: 'KegiatanKu',
     category: 'frontend',
-    categoryLabel: 'REACT • CSS • JS',
-    year: '2025',
-    tilt: -2.2,
-    tapeTilt: 2.5,
-    summary:
-      'Landing page kedai kopi Nusantara modern dengan animasi halus dan keranjang belanja interaktif.',
-    description:
-      'Website showcase & katalog online untuk brand kopi lokal Indonesia. Dibangun dengan layout responsif modern, transisi mikro yang halus, dan keranjang belanja interaktif dengan penyimpanan otomatis.',
-    features: [
-      'Filter menu kopi berdasarkan kategori (Espresso, Manual Brew, Signature)',
-      'Drawer keranjang belanja interaktif dengan penyimpanan LocalStorage',
-      'Desain responsif mobile-first dengan transisi scroll smooth',
-    ],
-    stack: ['React', 'HTML5', 'CSS3', 'JavaScript'],
-    demoUrl: 'https://github.com/ganirichou1-lang',
-    repoUrl: 'https://github.com/ganirichou1-lang',
-    preview: (
-      <svg viewBox="0 0 400 260" fill="none">
-        <rect width="400" height="260" fill="#1F1612" />
-        <circle cx="310" cy="128" r="95" fill="#D97706" fillOpacity="0.18" />
-        <text x="28" y="42" fill="#FDE68A" fontFamily="sans-serif" fontWeight="800" fontSize="11" letterSpacing="2">KOPINUSA</text>
-        <text x="28" y="102" fill="#FFFFFF" fontFamily="sans-serif" fontWeight="900" fontSize="24">ROASTED</text>
-        <text x="28" y="128" fill="#F59E0B" fontFamily="sans-serif" fontWeight="900" fontSize="24">IN BOGOR.</text>
-        <rect x="28" y="144" width="160" height="6" rx="3" fill="#A8A29E" />
-        <rect x="28" y="156" width="128" height="6" rx="3" fill="#78716C" />
-        <rect x="28" y="180" width="112" height="32" rx="16" fill="#F59E0B" />
-        <text x="46" y="200" fill="#1C1917" fontFamily="sans-serif" fontWeight="800" fontSize="10">PESAN MENU ↗</text>
-        <rect x="234" y="46" width="136" height="170" rx="16" fill="#2C201B" stroke="#44322A" />
-        <path d="M270 100H334L326 168H278L270 100Z" fill="#F59E0B" />
-        <rect x="266" y="92" width="72" height="12" rx="6" fill="#FEF3C7" />
-        <circle cx="302" cy="134" r="14" fill="#1F1612" />
-        <text x="262" y="196" fill="#FEF3C7" fontFamily="sans-serif" fontWeight="700" fontSize="10">ARABIKA GAYO</text>
-      </svg>
-    ),
-  },
-  {
-    id: 'gitstats-board',
-    title: 'GitStats Explorer',
-    category: 'frontend',
-    categoryLabel: 'JS + GITHUB API',
+    categoryLabel: 'NEXT.JS + TYPESCRIPT',
     year: '2026',
-    tilt: 1.9,
-    tapeTilt: -2.5,
+    tilt: -1.8,
     summary:
-      'Dashboard pelacak profil, repositori, dan visualisasi bahasa pemrograman via GitHub REST API.',
+      'Aplikasi to-do list harian dengan maskot Piko yang bereaksi terhadap progresmu.',
     description:
-      'Web app interaktif yang terhubung langsung dengan GitHub Public API untuk menampilkan profil developer, daftar repository terpopuler, serta grafik persentase bahasa pemrograman secara instan.',
+      'Aplikasi pencatat kegiatan harian yang nyaman dipakai di HP, tablet, maupun desktop. Kegiatan bisa diberi kategori, prioritas, tanggal, dan jam, lalu dipantau lewat halaman kalender dan statistik. Maskot Piko punya 11 ekspresi yang berubah sesuai progres.',
     features: [
-      'Pencarian username GitHub live menggunakan Async/Await Fetch API',
-      'Visualisasi grafik kontribusi & distribusi bahasa pemrograman',
-      'Mode dark/light otomatis & penyortiran repo berdasarkan bintang/update',
+      'Tambah, ubah, centang, dan hapus kegiatan dengan tombol Urungkan',
+      'Pencarian, filter, kalender, statistik, serta mode gelap / terang',
+      'Data tersimpan otomatis di browser (localStorage), tanpa perlu login',
     ],
-    stack: ['JavaScript', 'GitHub API', 'HTML5', 'CSS3'],
-    demoUrl: 'https://github.com/ganirichou1-lang',
-    repoUrl: 'https://github.com/ganirichou1-lang',
-    preview: (
-      <svg viewBox="0 0 400 260" fill="none">
-        <rect width="400" height="260" fill="#0B0F19" />
-        <rect x="22" y="22" width="356" height="44" rx="10" fill="#151C2C" stroke="#263147" />
-        <circle cx="46" cy="44" r="12" fill="#38BDF8" />
-        <text x="68" y="42" fill="#FFFFFF" fontFamily="sans-serif" fontWeight="800" fontSize="11">@ganirichou1-lang</text>
-        <text x="68" y="55" fill="#94A3B8" fontFamily="monospace" fontSize="8">SMK Wikrama Bogor • 24 Public Repos</text>
-        <rect x="22" y="80" width="356" height="82" rx="10" fill="#151C2C" stroke="#263147" />
-        <text x="36" y="99" fill="#94A3B8" fontFamily="sans-serif" fontWeight="700" fontSize="9">GITHUB CONTRIBUTIONS</text>
-        <g fill="#22C55E">
-          {[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17].map((col) => (
-            <React.Fragment key={col}>
-              <rect x={36 + col * 18} y={110} width="12" height="12" rx="3" opacity={((col * 37) % 10) / 10 + 0.25} />
-              <rect x={36 + col * 18} y={128} width="12" height="12" rx="3" opacity={((col * 53 + 19) % 10) / 10 + 0.25} />
-            </React.Fragment>
-          ))}
-        </g>
-        <rect x="22" y="176" width="356" height="62" rx="10" fill="#151C2C" stroke="#263147" />
-        <text x="36" y="196" fill="#94A3B8" fontFamily="sans-serif" fontWeight="700" fontSize="9">TOP LANGUAGES</text>
-        <rect x="36" y="208" width="125" height="12" rx="6" fill="#F7DF1E" />
-        <rect x="165" y="208" width="95" height="12" rx="6" fill="#FF2D20" />
-        <rect x="264" y="208" width="56" height="12" rx="6" fill="#3776AB" />
-        <rect x="324" y="208" width="38" height="12" rx="6" fill="#38BDF8" />
-      </svg>
-    ),
+    stack: ['Next.js', 'React', 'TypeScript', 'CSS3'],
+    demoUrl: 'https://kegiatanku-five.vercel.app',
+    repoUrl: 'https://github.com/ganirichou1-lang/KegiatanKU',
+    preview: screenshot('kegiatanku.webp', 'Tampilan beranda aplikasi KegiatanKu'),
+  },
+  {
+    id: 'laporboss',
+    title: 'LaporBoss',
+    category: 'laravel',
+    categoryLabel: 'LARAVEL + TAILWIND',
+    year: '2026',
+    tilt: 2.3,
+    summary:
+      'Kotak aspirasi online untuk siswa, lengkap dengan kode tiket untuk melacak statusnya.',
+    description:
+      'Wadah bagi siswa untuk menyampaikan ide, keluhan, dan aspirasi secara terstruktur. Setiap aspirasi mendapat kode tiket, sehingga siswa bisa memantau prosesnya dari diajukan sampai selesai tanpa harus membuat akun.',
+    features: [
+      'Kirim aspirasi per kategori dengan lampiran foto, tanpa login',
+      'Lacak status lewat kode tiket: Menunggu, Dibaca, Diproses, Selesai',
+      'Dashboard admin untuk menanggapi aspirasi dan mengelola kategori',
+    ],
+    stack: ['Laravel', 'PHP', 'Tailwind CSS', 'Blade'],
+    demoUrl: 'https://laporboss.vercel.app',
+    repoUrl: 'https://github.com/ganirichou1-lang/LAPORBOSS',
+    preview: screenshot('laporboss.webp', 'Tampilan halaman depan LaporBoss'),
+  },
+  {
+    id: 'mini-gramedia',
+    title: 'Mini Gramedia',
+    category: 'laravel',
+    categoryLabel: 'LARAVEL E-COMMERCE',
+    year: '2026',
+    tilt: -2.2,
+    summary:
+      'Toko buku online dengan katalog, keranjang belanja, dan paket langganan.',
+    description:
+      'Aplikasi toko buku berbasis Laravel. Pengunjung bisa mencari buku berdasarkan judul atau penulis dan menyaringnya per kategori, sedangkan admin mengelola buku, kategori, dan paket langganan dari panel khusus.',
+    features: [
+      'Pencarian judul & penulis, filter kategori, dan urutkan berdasarkan harga',
+      'Keranjang belanja dan paket langganan berisi kumpulan buku',
+      'Panel admin untuk kelola data dengan DataTables & ekspor Excel',
+    ],
+    stack: ['Laravel', 'PHP', 'Tailwind CSS', 'jQuery'],
+    demoUrl: 'https://mini-gramedia.vercel.app',
+    repoUrl: 'https://github.com/ganirichou1-lang/mini_gramedia',
+    preview: screenshot('mini-gramedia.webp', 'Tampilan halaman depan Mini Gramedia'),
   },
 ];

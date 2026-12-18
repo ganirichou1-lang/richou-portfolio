@@ -10,8 +10,7 @@ const TONES = ['light', 'dark', 'red'];
 const FILTERS = [
   { id: 'all', label: 'ALL', count: PROJECTS.length },
   { id: 'laravel', label: 'LARAVEL' },
-  { id: 'frontend', label: 'HTML / CSS / JS' },
-  { id: 'python', label: 'PYTHON' },
+  { id: 'frontend', label: 'NEXT.JS / REACT' },
 ];
 
 export default function ProjectsSection({
@@ -50,7 +49,7 @@ export default function ProjectsSection({
       <div className="projects-header">
         <RegMarks xs={[0, 100]} rows={['top']} />
 
-        <p className="projects-eyebrow">SELECTED WORKS &bull; 2025–2026</p>
+        <p className="projects-eyebrow">SELECTED WORKS &bull; 2026</p>
 
         <div className="projects-title-wrap">
           <motion.span
@@ -68,8 +67,8 @@ export default function ProjectsSection({
         </div>
 
         <p className="projects-subtitle">
-          Kumpulan project pilihan yang saya bangun menggunakan HTML, CSS, JavaScript, React,
-          Laravel, dan Python. Klik kartu project untuk melihat detailnya.
+          Kumpulan project yang sudah live di Vercel, dibangun dengan Laravel, Next.js, React, dan
+          TypeScript. Klik kartu untuk melihat detail, demo, dan kodenya.
         </p>
 
         <div className="filter-bar" role="group" aria-label="Filter kategori project">
